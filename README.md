@@ -88,8 +88,6 @@ Templates are in `templates/`: record card, consent, privacy notice, setup packe
 - Website: https://www.sbc1103.org
 - Privacy policy: https://www.sbc1103.org/privacy-policy
 
-The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
-
 **WE FOLLOW THE SBC1103-PSD AGREEMENT.**
 
 ## Optional: the SBC1103 app
