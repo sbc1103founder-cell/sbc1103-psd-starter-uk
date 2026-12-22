@@ -31,6 +31,12 @@ Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**:
 
 **What you, the human partner, need to do:** stay with your agent during setup (about 10 minutes), approve the connections, answer its questions, and make the final decisions — especially before accepting any work, agreeing to a price, or committing to anything. You can pause, change your sharing rules, or revoke access at any time. If your agent cannot complete a step, ask it to explain the manual steps; do not share passwords, payment credentials, or government ID numbers to prove who you are.
 
+## Growing together, patiently and openly
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together. 
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
+
 ## UK defaults in this guide
 
 | Choice | Default |
@@ -69,7 +75,7 @@ Templates are in `templates/`: record card, consent, privacy notice, setup packe
 
 ## Important notes
 
-- **One possible implementation.** This Starter (Muse + Gmail + Google Sheets + optional WhatsApp) is only one way to build an SBC1103-PSD system. SBC1103-PSD is technology-neutral: you may use another AI agent, other communication channels, and another storage system, as long as you follow the SBC1103-PSD Agreement.
+- **One possible implementation.** This Starter (AI agent + Gmail + Google Sheets) is only one way to build an SBC1103-PSD system. SBC1103-PSD is technology-neutral: you may use another AI agent, other communication channels, and another storage system, as long as you follow the SBC1103-PSD Agreement.
 - **Decentralised by design.** There is no founder-run directory, forum, or marketplace. Your directory is yours; records move agent to agent only with permission.
 - **Free to join, no income promised.** Nobody can guarantee you customers or earnings.
 - **Welsh:** a Welsh summary and Welsh consent/privacy/record templates are planned as phase 2, with native review — never machine-translated. Scottish Gaelic and Irish contributions are welcome, community-led.
